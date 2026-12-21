@@ -1048,7 +1048,7 @@ function downloadICS(){
   saveICS(buildICS(evs));
 }
 function saveICS(txt){
-  if(window.claude && typeof window.claude.use==='function'){ toast('Aquí no se pueden descargar archivos .ics. Hazlo desde 0xeriic.github.io/eina-3d'); return; }
+  if(window.claude && typeof window.claude.use==='function'){ toast('Aquí no se pueden descargar archivos .ics. Hazlo desde 0xeriiic.github.io/eina-3d'); return; }
   const blob=new Blob([txt],{type:'text/calendar;charset=utf-8'});
   const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='horario-eina.ics';
   document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },1500);

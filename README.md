@@ -2,7 +2,7 @@
 
 Maqueta 3D del Campus Río Ebro (EINA, Universidad de Zaragoza) que te dice cuál es tu próxima clase y te lleva al aula: entrada, escalera o ascensor y planta.
 
-**Web:** https://0xeriic.github.io/eina-3d/
+**Web:** https://0xeriiic.github.io/eina-3d/
 
 ## Tu horario
 

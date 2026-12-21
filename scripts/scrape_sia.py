@@ -19,7 +19,7 @@ except ImportError:
 
 BASE = 'https://sia.unizar.es/pds/consultaPublica/'
 CENTRO = '110'
-UA = 'Eina3D-horarios/1.0 (+https://0xeriic.github.io/eina-3d/)'
+UA = 'Eina3D-horarios/1.0 (+https://0xeriiic.github.io/eina-3d/)'
 
 
 class Selects(HTMLParser):
